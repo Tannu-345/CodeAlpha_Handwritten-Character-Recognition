@@ -23,7 +23,7 @@ wheels/
 *.egg
 
 # Virtual environments
-.venv/
+.venv*/
 venv/
 env/
 ENV/
@@ -47,6 +47,7 @@ data/*
 # Trained / large generated model files
 models/*
 !models/.gitkeep
+!models/cnn.py
 *.h5
 *.keras
 *.hdf5
@@ -73,3 +74,10 @@ mlruns/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Temporary QA and generated debug images
+sample_images/invalid_image.png
+sample_images/large_image.png
+sample_images/one_pixel.png
+sample_images/wide_image.png
+sample_images/processed_digit5.png

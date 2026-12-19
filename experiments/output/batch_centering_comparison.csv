@@ -1,0 +1,7 @@
+filename,actual_label,method_a_pred,method_a_confidence,method_a_correct,method_b_pred,method_b_confidence,method_b_correct
+digit2.png,2,2,95.03,True,2,96.10,True
+digit5.png,5,5,29.57,True,5,38.88,True
+digit5_thick.png,5,5,99.37,True,5,99.59,True
+digit6_left_extended.png,6,5,41.12,False,5,88.44,False
+digit7.png,7,7,86.68,True,7,96.77,True
+digit8.png,8,8,98.60,True,8,98.60,True
